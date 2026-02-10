@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/animations.css">  
+    <link rel="stylesheet" href="css/main.css">  
+    <link rel="stylesheet" href="css/index.css">
+    <title>MediCare</title>
+    <style>
+        table{
+            animation: transitionIn-Y-bottom 0.5s;
+        }
+
+        @media (max-width: 768px) {
+            .full-height {
+                padding: 20px 10px;
+                min-height: 100vh;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+            }
+            
+            table {
+                width: 100%;
+                border-spacing: 0;
+            }
+            
+            .edoc-logo {
+                font-size: 1.8rem !important;
+                text-align: left;
+                display: block;
+            }
+            
+            .heading-text {
+                font-size: 1.8rem !important;
+                line-height: 1.2;
+                margin-top: 20px;
+                text-align: center;
+            }
+            
+            .sub-text2 {
+                font-size: 1rem !important;
+                line-height: 1.5;
+                padding: 0 10px;
+                text-align: center;
+            }
+            
+            .footer-hashen {
+                font-size: 0.8rem !important;
+                margin-top: 30px;
+            }
+            
+            /* Navigation styling for mobile */
+            .nav-item {
+                font-size: 0.9rem !important;
+                padding: 5px 8px !important;
+                margin: 0 2px !important;
+            }
+            
+            /* Button styling for mobile */
+            .login-btn {
+                width: 90% !important;
+                max-width: 300px;
+                padding: 12px 20px !important;
+                font-size: 1rem !important;
+                margin: 20px auto;
+                display: block;
+            }
+            
+            /* Stack table rows on mobile */
+            tr {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                margin-bottom: 10px;
+            }
+            
+            td {
+                width: 100% !important;
+                text-align: center;
+                padding: 5px 0;
+                display: block;
+            }
+            
+            /* Specific styling for navigation row */
+            tr:first-child {
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: center;
+                margin-bottom: 20px;
+                flex-wrap: wrap;
+            }
+            
+            tr:first-child td:first-child {
+                width: 100% !important;
+                text-align: center;
+                margin-bottom: 10px;
+            }
+            
+            tr:first-child td:nth-child(2),
+            tr:first-child td:nth-child(3) {
+                width: auto !important;
+                flex: 1;
+            }
+        }
+        
+        /* For very small screens */
+        @media (max-width: 480px) {
+            .heading-text {
+                font-size: 1.5rem !important;
+            }
+            
+            .sub-text2 {
+                font-size: 0.9rem !important;
+                padding: 0 5px;
+            }
+            
+            .nav-item {
+                font-size: 0.8rem !important;
+                padding: 4px 6px !important;
+            }
+            
+            .edoc-logo {
+                font-size: 1.5rem !important;
+            }
+            
+            .login-btn {
+                padding: 10px 15px !important;
+                font-size: 0.9rem !important;
+            }
+        }
+        
+        /* For tablets and medium screens */
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .full-height {
+                padding: 40px 20px;
+            }
+            
+            .heading-text {
+                font-size: 2.2rem !important;
+            }
+            
+            .sub-text2 {
+                font-size: 1.2rem !important;
+                padding: 0 20px;
+            }
+        }
+    </style>
+        
+</head>
+<body>
+    
+    <div class="full-height">
+        <center>
+        <table border="0">
+            <tr>
+                <td width="80%">
+                    <font class="edoc-logo">MediCare </font>
+                </td>
+                <td width="10%">
+                   <a href="login.php"  class="non-style-link"><p class="nav-item">LOGIN</p></a>
+                </td>
+                <td  width="10%">
+                    <a href="signup.php" class="non-style-link"><p class="nav-item" style="padding-right: 10px;">REGISTER</p></a>
+                </td>
+            </tr>
+            
+            <tr>
+                <td  colspan="3">
+                    <p class="heading-text">Avoid Hassles & Delays.</p>
+
+                </td>
+            </tr>
+            <tr>
+                <td  colspan="3">
+                    <p class="sub-text2">How is health today, Sounds like not good!<br>Don't worry. Find your doctor online Book as you wish with MediCare <br>
+                    We offer you a free doctor channeling service, Make your appointment now.</p>
+                </td>
+            </tr>
+            <tr>
+                
+                <td colspan="3">
+                    <center>
+                    <a href="login.php" >
+                        <input type="button" value="Make Appointment" class="login-btn btn-primary btn" style="padding-left: 25px;padding-right: 25px;padding-top: 10px;padding-bottom: 10px;">
+                    </a>
+                </center>
+                </td>
+                
+            </tr>
+            <tr>
+                <td colspan="3">
+                   
+                </td>
+            </tr>
+        </table>
+        <p class="sub-text2 footer-hashen">A Web Solution by Group 6.</p>
+    </center>
+    
+    </div>
+</body>
+</html>
